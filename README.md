@@ -1,5 +1,7 @@
 # PDV & Estoque Inteligente
 
+> **Aplicação online:** [https://mvneves-dev.github.io/pdv-estoque-inteligente/](https://mvneves-dev.github.io/pdv-estoque-inteligente/)
+
 Aplicação local de frente de caixa, controle transacional de estoque e análise de Curva ABC para operações de varejo.
 
 [![React](https://img.shields.io/badge/React-18-149ECA?logo=react&logoColor=white)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.6-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/) [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vite.dev/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/) [![Lucide React](https://img.shields.io/badge/Lucide_React-icons-F56565)](https://lucide.dev/) [![Recharts](https://img.shields.io/badge/Recharts-3.11.3-22A699)](https://recharts.org/) [![MIT](https://img.shields.io/badge/license-MIT-15803D)](LICENSE)
